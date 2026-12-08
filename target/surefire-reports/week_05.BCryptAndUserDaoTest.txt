@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: week_05.BCryptAndUserDaoTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.745 s -- in week_05.BCryptAndUserDaoTest
